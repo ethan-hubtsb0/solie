@@ -2,7 +2,7 @@ import threading
 
 from PySide6 import QtWidgets, QtCore, QtGui
 
-from module.widget.ask_popup_content import AskPopupContent
+from module.widget.popup_box import PopupBox
 
 # https://stackoverflow.com/questions/67029993/pyqt-creating-a-popup-in-the-window
 
@@ -52,7 +52,8 @@ class AskPopup(QtWidgets.QWidget):
         # ■■■■■ visaul box ■■■■■
 
         # box
-        content_box = AskPopupContent(autoFillBackground=True)
+        content_box = PopupBox(autoFillBackground=True)
+        content_box.setFixedSize(560, 560)
         content_box_layout = QtWidgets.QVBoxLayout(content_box)
         full_layout.addWidget(content_box)
 
